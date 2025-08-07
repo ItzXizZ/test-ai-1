@@ -1,0 +1,73 @@
+{
+  "name": "ai-chat-avatar-feature",
+  "version": "2.0.0",
+  "description": "AI-powered virtual companion with 3D avatar, personality modes, and voice interaction",
+  "main": "frontend/pages/AIShuraMain.jsx",
+  "scripts": {
+    "dev": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "start-backend": "cd backend && npm start",
+    "start-frontend": "cd frontend && npm start",
+    "install-all": "cd frontend && npm install && cd ../backend && npm install"
+  },
+  "keywords": [
+    "ai",
+    "avatar",
+    "3d",
+    "chat",
+    "voice",
+    "personality",
+    "virtual-companion",
+    "three.js",
+    "react",
+    "openai",
+    "elevenlabs",
+    "lip-sync"
+  ],
+  "author": "AIShura Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/riteshvish02/AIshura-frontend.git"
+  },
+  "bugs": {
+    "url": "https://github.com/riteshvish02/AIshura-frontend/issues"
+  },
+  "homepage": "https://github.com/riteshvish02/AIshura-frontend#readme",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "react": "^18.0.0",
+    "three": "^0.150.0",
+    "@react-three/fiber": "^8.0.0",
+    "@react-three/drei": "^9.0.0",
+    "framer-motion": "^10.0.0",
+    "wawa-lipsync": "^1.0.0",
+    "express": "^4.18.0",
+    "openai": "^4.0.0",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "vite": "^4.0.0",
+    "@vitejs/plugin-react": "^4.0.0",
+    "nodemon": "^3.0.0"
+  },
+  "features": [
+    "4 AI Personality Modes (Lover, Happy, Sad, Angry)",
+    "Real-time Voice Recognition & TTS",
+    "3D Avatar with Lip Sync Animation",
+    "Separate Conversation Threads per Personality",
+    "Advanced Facial Expression System",
+    "ElevenLabs & OpenAI Integration",
+    "Proper Microphone Control",
+    "Emotion Detection",
+    "Camera Controls & View Modes",
+    "Persistent Chat History"
+  ],
+  "systemRequirements": {
+    "browser": "Chrome, Firefox, Safari, Edge (latest versions)",
+    "microphone": "Required for voice interaction",
+    "apiKeys": "OpenAI API Key (required), ElevenLabs API Key (optional)"
+  }
+}
